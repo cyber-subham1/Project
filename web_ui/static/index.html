@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Enhanced Emotion VQA</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace" aria-label="Enhanced emotion VQA chat">
+        <aside class="image-panel" aria-label="Image upload">
+          <div class="brand-row">
+            <div>
+              <h1>Enhanced Emotion VQA</h1>
+              <p>Best live configuration</p>
+            </div>
+            <span class="status-pill" id="status-pill">Ready</span>
+          </div>
+
+          <label class="upload-zone" for="image-input" id="upload-zone">
+            <input id="image-input" type="file" accept="image/*" />
+            <span class="upload-title">Upload Image</span>
+            <span class="upload-name" id="upload-name">No image selected</span>
+          </label>
+
+          <div class="preview-frame">
+            <img id="preview-image" alt="Uploaded preview" />
+            <div class="preview-empty" id="preview-empty">Image preview</div>
+          </div>
+        </aside>
+
+        <section class="chat-panel" aria-label="VQA chat">
+          <div class="chat-log" id="chat-log"></div>
+
+          <div class="quick-row" aria-label="Quick questions">
+            <button type="button" data-question="What compound emotion is shown?">Compound</button>
+            <button type="button" data-question="Which basic emotions are present?">Basics</button>
+            <button type="button" data-question="Is anyone happy?">Happy?</button>
+            <button type="button" data-question="How many people are there?">Count</button>
+          </div>
+
+          <form class="chat-form" id="chat-form">
+            <select id="language-select" aria-label="Answer language">
+              <option value="en">English</option>
+              <option value="hi">Hindi</option>
+              <option value="bn">Bengali</option>
+              <option value="te">Telugu</option>
+              <option value="ta">Tamil</option>
+              <option value="kn">Kannada</option>
+              <option value="ml">Malayalam</option>
+              <option value="mr">Marathi</option>
+              <option value="gu">Gujarati</option>
+              <option value="pa">Punjabi</option>
+              <option value="ur">Urdu</option>
+              <option value="es">Spanish</option>
+              <option value="fr">French</option>
+              <option value="de">German</option>
+              <option value="ar">Arabic</option>
+              <option value="zh-CN">Chinese</option>
+              <option value="ja">Japanese</option>
+            </select>
+            <input
+              id="message-input"
+              type="text"
+              autocomplete="off"
+              placeholder="Ask about the uploaded image"
+              aria-label="Message"
+            />
+            <button id="send-button" type="submit">Send</button>
+          </form>
+        </section>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
